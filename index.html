@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZakrenzModder | Music Player</title>
+    <meta name="description" content="Project Music Player By ZakrenzModder.">
+    <link rel="icon" type="image/png" sizes="512x512" href="ZakrenzModder.jpeg">
+    <link rel="apple-touch-icon" sizes="512x512" href="ZakrenzModder.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="music-player">
+        <div class="album-art" id="music-card">
+            <img src="ZakrenzModder.jpeg" alt="Album Zakrenz">
+        </div>
+        <div class="song-info">
+            <div class="song-title">Nightcore - Where We Started</div>
+            <div class="song-artist">(Lost Sky ft. Jex) - Lyrics By Zakrenz</div>
+        </div>
+        <div class="time-info">
+            <span id="current-time">0:00</span>
+            <span id="duration">3:00</span>
+        </div>
+        <div class="progress-container" id="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="controls">
+            <button class="control-btn"><i class="fas fa-backward"></i></button>
+            <button class="play-btn" id="play-btn"><i class="fas fa-play"></i></button>
+            <button class="control-btn"><i class="fas fa-forward"></i></button>
+        </div>
+        <div class="volume-control">
+            <i class="fas fa-volume-down"></i>
+            <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.01" value="0.7">
+            <i class="fas fa-volume-up"></i>
+        </div>
+        <div class="lyrics-box" id="lyrics-box">
+          <div class="lyrics-line">
+             <span class="original">Lirik akan muncul ketika kamu memulai musik</span>
+             <span class="translation">(Terjemahan lirik akan muncul disini)</span>
+          </div>
+          <div class="lyrics-line">
+             <span class="original"></span>
+             <span class="translation"></span>
+          </div>
+        </div>
+        <audio id="music-audio" src="z.mp3"></audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
