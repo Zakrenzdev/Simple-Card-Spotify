@@ -14,11 +14,11 @@
 <body>
     <div class="music-player">
         <div class="album-art" id="music-card">
-            <img src="ZakrenzModder.jpeg" alt="Album Zakrenz">
+            <img src="icon1.png" alt="Album Zakrenz" id="album-art-img">
         </div>
         <div class="song-info">
-            <div class="song-title">Nightcore - Where We Started</div>
-            <div class="song-artist">(Lost Sky ft. Jex) - Lyrics By Zakrenz</div>
+            <div class="song-title" id="song-title">Nightcore - Legends Never Die</div>
+            <div class="song-artist" id="song-artist">(Against The Current) - Lyrics</div>
         </div>
         <div class="time-info">
             <span id="current-time">0:00</span>
@@ -28,9 +28,10 @@
             <div class="progress-bar" id="progress-bar"></div>
         </div>
         <div class="controls">
-            <button class="control-btn"><i class="fas fa-backward"></i></button>
+            <button class="control-btn" id="prev-btn"><i class="fas fa-backward"></i></button>
             <button class="play-btn" id="play-btn"><i class="fas fa-play"></i></button>
-            <button class="control-btn"><i class="fas fa-forward"></i></button>
+            <button class="control-btn" id="next-btn"><i class="fas fa-forward"></i></button>
+            <button class="control-btn" id="switch-btn"><i class="fas fa-random"></i></button>
         </div>
         <div class="volume-control">
             <i class="fas fa-volume-down"></i>
@@ -38,16 +39,12 @@
             <i class="fas fa-volume-up"></i>
         </div>
         <div class="lyrics-box" id="lyrics-box">
-          <div class="lyrics-line">
-             <span class="original">Lirik akan muncul ketika kamu memulai musik</span>
-             <span class="translation">(Terjemahan lirik akan muncul disini)</span>
-          </div>
-          <div class="lyrics-line">
-             <span class="original"></span>
-             <span class="translation"></span>
-          </div>
+            <div class="lyrics-line">
+                <span class="original">Lirik akan muncul ketika kamu memulai musik</span>
+                <span class="translation">(Terjemahan lirik akan muncul disini)</span>
+            </div>
         </div>
-        <audio id="music-audio" src="z.mp3"></audio>
+        <audio id="music-audio" src="y.mp3"></audio>
     </div>
     <script src="script.js"></script>
 </body>
